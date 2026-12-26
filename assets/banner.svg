@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Jay Kumar Verma, ecommerce operations and automation">
+<rect width="1200" height="300" rx="16" fill="#1f4e5f"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="64" y="128" font-size="58" font-weight="700" fill="#fff">Jay Kumar Verma</text>
+<text x="64" y="180" font-size="29" fill="#d5e6ea">Ecommerce operations and automation</text>
+<text x="64" y="224" font-size="22" fill="#a9c7cf">Shopify, Google Sheets, Apps Script, Python</text>
+<rect x="760" y="52" width="376" height="196" rx="10" fill="#fff"/>
+<path d="M760 62a10 10 0 0 1 10-10h356a10 10 0 0 1 10 10v32H760z" fill="#119f58"/>
+<text x="780" y="81" font-size="20" font-weight="600" fill="#fff">Daily checks</text>
+<g font-size="19" fill="#1f3340"><text x="780" y="126">Courier bill</text><text x="780" y="172">Addresses</text><text x="780" y="218">Stock level</text></g>
+<g font-size="19" font-weight="600" text-anchor="end"><text x="1116" y="126" fill="#0b7a42">Checked</text><text x="1116" y="172" fill="#0b7a42">Checked</text><text x="1116" y="218" fill="#a8480f">Reorder</text></g>
+<path d="M760 143h376M760 189h376" stroke="#dfe6e8"/>
+</g></svg>
