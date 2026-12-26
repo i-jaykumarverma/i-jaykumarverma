@@ -9,7 +9,7 @@ I run ecommerce operations and build small tools that take repeated work off the
 | Dispatch processing | 2 hours | 15 minutes |
 | Courier bill check | 4 hours | 30 minutes |
 
-These tools are private. The projects below are separate samples that use made-up data.
+These come from in-house tools, which stay private. See the [full list of 65 tools](TOOLS.md). The projects below are separate samples that use made-up data.
 
 ## Sample projects
 
