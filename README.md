@@ -18,8 +18,11 @@ These come from in-house tools, which stay private. See the [full list of 65 too
 | [courier-bill-check](https://github.com/i-jaykumarverma/courier-bill-check) | Finds wrong weight, zone, rate and double billing in a courier bill | Python |
 | [address-check](https://github.com/i-jaykumarverma/address-check) | Marks each order to ship or hold before dispatch | Python |
 | [order-stock-sheet](https://github.com/i-jaykumarverma/order-stock-sheet) | Turns an order list into daily sales and stock alerts | Google Apps Script |
+| [cod-payment-check](https://github.com/i-jaykumarverma/cod-payment-check) | Matches cash on delivery payments with orders and shows what is short or overdue | Python |
+| [daily-report-maker](https://github.com/i-jaykumarverma/daily-report-maker) | Turns a work log into a one-page report | Python |
+| [parcel-weight-calculator](https://github.com/i-jaykumarverma/parcel-weight-calculator) | Finds the chargeable weight of a parcel. [Try it live](https://i-jaykumarverma.github.io/parcel-weight-calculator/) | JavaScript |
 
-Each project has sample data, tests and a short guide.
+Each project has tests and a short guide.
 
 ## What I can help with
 
